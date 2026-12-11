@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронювання - Arôme caffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Arôme caffee</div>
+
+        <ul class="menu">
+            <li><a href="index.html" class="menu-list">Головна</a></li>
+            <li><a href="menu.html" class="menu-list">Меню</a></li>
+            <li><a href="gallery.html" class="menu-list">Галерея</a></li>
+            <li><a href="booking.html" class="menu-list">Бронювання</a></li>
+        </ul>
+    </header>
+
+    <main class="booking-page">
+
+        <div class="booking-form">
+
+            <h1>Забронювати<br>столик</h1>
+
+            <p class="booking-subtitle">
+                Зарезервуйте ідеальний час у нашій затишній кав'ярні
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="name">Ваше повне ім'я</label>
+                <input type="text" id="name" name="name" required>
+
+                <div class="booking-row">
+
+                    <div class="booking-field">
+                        <label for="date">Дата бронювання</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="time">Бажаний час</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+
+                </div>
+
+                <label for="guests">Кількість гостей</label>
+
+                <div class="guest-counter">
+                    <button type="button">−</button>
+                    <input type="number" id="guests" name="guests" value="2" min="1" max="20">
+                    <button type="button">+</button>
+                </div>
+
+                <div class="agreement">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">
+                        Я згоден з правилами та умовами бронювання
+                    </label>
+                </div>
+
+                <button type="submit" class="booking-submit">
+                    ✓ Підтвердити бронювання
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Arôme Coffee.</p>
+    </footer>
+
+</body>
+</html>
